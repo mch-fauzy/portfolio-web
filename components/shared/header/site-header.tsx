@@ -7,7 +7,7 @@ import { navItems } from "@/lib/portfolio-data";
 import { cn } from "@/lib/utils";
 import { Container } from "@/components/shared/container/container";
 import { ThemeToggle } from "@/components/shared/theme/theme-toggle";
-import { Button } from "@/components/ui/button";
+import { Button } from "@/shared/components/ui/button";
 import type { SiteHeaderProps } from "@/types/components";
 
 export function SiteHeader({ brandName }: SiteHeaderProps) {

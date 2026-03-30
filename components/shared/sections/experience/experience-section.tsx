@@ -1,6 +1,6 @@
 import { Container } from "@/components/shared/container/container";
 import { SectionBadge } from "@/components/shared/sections/section-badge";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/shared/components/ui/card";
 import { experience } from "@/lib/portfolio-data";
 
 export function ExperienceSection() {

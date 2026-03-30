@@ -4,9 +4,9 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { useMemo } from "react";
 import type { ProjectItem } from "@/types/portfolio";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Badge } from "@/shared/components/ui/badge";
+import { Button } from "@/shared/components/ui/button";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/shared/components/ui/card";
 import { ProjectCarousel } from "@/components/shared/sections/projects/project-carousel";
 
 interface ProjectCardProps {

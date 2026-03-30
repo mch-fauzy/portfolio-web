@@ -1,5 +1,5 @@
 import { cn } from "@/lib/utils";
-import { Badge } from "@/components/ui/badge";
+import { Badge } from "@/shared/components/ui/badge";
 import type { SectionBadgeProps } from "@/types/components";
 
 export function SectionBadge({

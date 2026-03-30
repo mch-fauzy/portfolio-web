@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { buttonVariants } from "@/components/ui/button";
+import { buttonVariants } from "@/shared/components/ui/button";
 import { Container } from "@/components/shared/container/container";
 import { socialLinks } from "@/lib/portfolio-data";
 import { cn } from "@/lib/utils";

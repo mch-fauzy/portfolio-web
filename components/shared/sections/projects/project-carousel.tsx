@@ -3,14 +3,14 @@
 import Image from "next/image";
 import { useEffect, useState } from "react";
 import type { ProjectMedia } from "@/types/portfolio";
-import type { CarouselApi } from "@/components/ui/carousel";
+import type { CarouselApi } from "@/shared/components/ui/carousel";
 import {
   Carousel,
   CarouselContent,
   CarouselItem,
   CarouselNext,
   CarouselPrevious,
-} from "@/components/ui/carousel";
+} from "@/shared/components/ui/carousel";
 import { cn } from "@/lib/utils";
 
 interface ProjectCarouselProps {
