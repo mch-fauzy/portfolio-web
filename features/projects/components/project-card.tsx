@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import type { ProjectItem } from "@/features/projects/types/projects.types";
+import type { ProjectItem } from "@/features/projects/types/projects";
 import { Button } from "@/shared/components/ui/button";
 import { ProjectCarousel } from "@/features/projects/components/project-carousel";
 import { getInitials } from "@/features/projects/utils/get-initials";

@@ -1,4 +1,4 @@
-import type { NavItem, SocialLink } from "@/shared/types/navigation.types";
+import type { NavItem, SocialLink } from "@/shared/types/navigation";
 
 export const navItems: readonly NavItem[] = [
   { label: "About", href: "#about" },

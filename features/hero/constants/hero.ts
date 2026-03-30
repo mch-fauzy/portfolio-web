@@ -1,4 +1,4 @@
-import type { Metric, ProfileImage } from "@/features/hero/types/hero.types";
+import type { Metric, ProfileImage } from "@/features/hero/types/hero";
 
 export const heroMetrics: readonly Metric[] = [
   {

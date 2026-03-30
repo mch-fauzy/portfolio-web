@@ -1,4 +1,4 @@
-import type { ExperienceItem } from "@/features/experience/types/experience.types";
+import type { ExperienceItem } from "@/features/experience/types/experience";
 
 export const experience: readonly ExperienceItem[] = [
   {

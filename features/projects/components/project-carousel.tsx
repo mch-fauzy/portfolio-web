@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useState } from "react";
-import type { ProjectMedia } from "@/features/projects/types/projects.types";
+import type { ProjectMedia } from "@/features/projects/types/projects";
 import type { CarouselApi } from "@/shared/components/ui/carousel";
 import {
   Carousel,

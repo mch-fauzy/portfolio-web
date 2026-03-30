@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
-import { navItems } from "@/shared/constants/navigation.constants";
+import { navItems } from "@/shared/constants/navigation";
 import { cn } from "@/shared/utils/cn";
 import { Container } from "@/shared/components/container";
 import { Button } from "@/shared/components/ui/button";

@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/shared/components/container";
 import { Button } from "@/shared/components/ui/button";
-import { heroProfileImage } from "@/features/hero/constants/hero.constants";
+import { heroProfileImage } from "@/features/hero/constants/hero";
 import { HeroMetrics } from "@/features/hero/components/hero-metrics";
 
 const DELAY_0 = { animationDelay: "0ms" } as const;

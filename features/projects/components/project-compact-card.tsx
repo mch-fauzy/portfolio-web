@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { ProjectItem } from "@/features/projects/types/projects.types";
+import type { ProjectItem } from "@/features/projects/types/projects";
 import { getInitials } from "@/features/projects/utils/get-initials";
 
 export function ProjectCompactCard({

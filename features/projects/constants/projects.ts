@@ -1,4 +1,4 @@
-import type { ProjectItem } from "@/features/projects/types/projects.types";
+import type { ProjectItem } from "@/features/projects/types/projects";
 
 export const featuredProjects: readonly ProjectItem[] = [
   {

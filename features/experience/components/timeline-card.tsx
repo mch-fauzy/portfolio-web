@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { ChevronDown } from "lucide-react";
 import { cn } from "@/shared/utils/cn";
-import type { ExperienceItem } from "@/features/experience/types/experience.types";
+import type { ExperienceItem } from "@/features/experience/types/experience";
 
 export function TimelineCard({
   item,

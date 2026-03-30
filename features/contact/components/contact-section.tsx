@@ -3,8 +3,8 @@ import { Container } from "@/shared/components/container";
 import { SectionBadge } from "@/shared/components/section-badge";
 import { ScrollReveal } from "@/shared/components/scroll-reveal";
 import { Button } from "@/shared/components/ui/button";
-import { contact } from "@/features/contact/constants/contact.constants";
-import { socialLinks } from "@/shared/constants/navigation.constants";
+import { contact } from "@/features/contact/constants/contact";
+import { socialLinks } from "@/shared/constants/navigation";
 
 export function ContactSection() {
   return (

@@ -2,8 +2,8 @@ import { Server, Monitor, Workflow, Sparkles } from "lucide-react";
 import { Container } from "@/shared/components/container";
 import { SectionBadge } from "@/shared/components/section-badge";
 import { ScrollReveal } from "@/shared/components/scroll-reveal";
-import { skills } from "@/features/skills/constants/skills.constants";
-import type { SkillCategoryName } from "@/features/skills/types/skills.types";
+import { skills } from "@/features/skills/constants/skills";
+import type { SkillCategoryName } from "@/features/skills/types/skills";
 
 const iconByCategory: Record<SkillCategoryName, React.ReactNode> = {
   Backend: <Server className="size-4" />,

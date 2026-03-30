@@ -1,4 +1,4 @@
-import type { SkillCategory } from "@/features/skills/types/skills.types";
+import type { SkillCategory } from "@/features/skills/types/skills";
 
 export const skills: readonly SkillCategory[] = [
   {

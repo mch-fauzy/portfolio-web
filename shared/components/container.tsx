@@ -1,5 +1,5 @@
 import { cn } from "@/shared/utils/cn";
-import type { ContainerProps } from "@/shared/types/components.types";
+import type { ContainerProps } from "@/shared/types/components";
 
 export function Container({ className, ...props }: ContainerProps) {
   return (

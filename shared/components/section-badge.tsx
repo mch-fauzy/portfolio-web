@@ -1,5 +1,5 @@
 import { cn } from "@/shared/utils/cn";
-import type { SectionBadgeProps } from "@/shared/types/components.types";
+import type { SectionBadgeProps } from "@/shared/types/components";
 
 export function SectionBadge({
   eyebrow,

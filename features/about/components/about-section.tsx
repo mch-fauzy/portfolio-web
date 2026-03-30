@@ -5,7 +5,7 @@ import {
   availability,
   quickFacts,
   primaryLanguages,
-} from "@/features/about/constants/about.constants";
+} from "@/features/about/constants/about";
 
 export function AboutSection() {
   return (

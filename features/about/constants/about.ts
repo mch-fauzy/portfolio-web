@@ -1,4 +1,4 @@
-import type { Availability, QuickFact } from "@/features/about/types/about.types";
+import type { Availability, QuickFact } from "@/features/about/types/about";
 
 export const availability: Availability = {
   note: "Open to opportunities",

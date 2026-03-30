@@ -2,9 +2,11 @@
 
 import { useScrollReveal } from "@/shared/hooks/use-scroll-reveal";
 import { useCountUp } from "@/shared/hooks/use-count-up";
-import { heroMetrics } from "@/features/hero/constants/hero.constants";
+import { heroMetrics } from "@/features/hero/constants/hero";
 
 const HERO_SCROLL_THRESHOLD = 0.1;
+
+const DELAY_320 = { animationDelay: "320ms" } as const;
 
 function MetricCounter({
   value,
@@ -53,5 +55,3 @@ export function HeroMetrics() {
     </div>
   );
 }
-
-const DELAY_320 = { animationDelay: "320ms" } as const;
