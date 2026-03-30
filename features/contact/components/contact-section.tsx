@@ -1,10 +1,10 @@
-import Link from "next/link";
-import { Container } from "@/shared/components/container";
-import { SectionBadge } from "@/shared/components/section-badge";
-import { ScrollReveal } from "@/shared/components/scroll-reveal";
-import { Button } from "@/shared/components/ui/button";
-import { CONTACT } from "@/features/contact/constants/contact";
-import { SOCIAL_LINKS } from "@/shared/constants/navigation";
+import Link from 'next/link';
+import { Container } from '@/shared/components/container';
+import { SectionBadge } from '@/shared/components/section-badge';
+import { ScrollReveal } from '@/shared/components/scroll-reveal';
+import { Button } from '@/shared/components/ui/button';
+import { CONTACT } from '@/features/contact/constants/contact';
+import { SOCIAL_LINKS } from '@/shared/constants/navigation';
 
 export function ContactSection() {
   return (
@@ -12,19 +12,12 @@ export function ContactSection() {
       <Container>
         <ScrollReveal>
           <div className="text-center">
-            <SectionBadge
-              eyebrow="Contact"
-              title="Let's build something."
-              align="center"
-            />
+            <SectionBadge eyebrow="Contact" title="Let's build something." align="center" />
             <p className="-mt-8 mb-8 text-sm text-muted-foreground">
               Got a project in mind? I&apos;d love to hear about it.
             </p>
 
-            <Button
-              asChild
-              className="rounded-sm px-8 text-sm font-bold uppercase tracking-wider"
-            >
+            <Button asChild className="rounded-sm px-8 text-sm font-bold uppercase tracking-wider">
               <Link href={`mailto:${CONTACT.email}`}>Get in Touch</Link>
             </Button>
 

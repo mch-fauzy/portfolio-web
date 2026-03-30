@@ -1,6 +1,6 @@
-import Link from "next/link";
-import { Container } from "@/shared/components/container";
-import { SOCIAL_LINKS } from "@/shared/constants/navigation";
+import Link from 'next/link';
+import { Container } from '@/shared/components/container';
+import { SOCIAL_LINKS } from '@/shared/constants/navigation';
 
 export function SiteFooter() {
   return (

@@ -1,9 +1,9 @@
-import { Container } from "@/shared/components/container";
-import { SectionBadge } from "@/shared/components/section-badge";
-import { ScrollReveal } from "@/shared/components/scroll-reveal";
-import { FEATURED_PROJECTS } from "@/features/projects/constants/projects";
-import { ProjectCard } from "@/features/projects/components/project-card";
-import { ProjectCompactCard } from "@/features/projects/components/project-compact-card";
+import { Container } from '@/shared/components/container';
+import { SectionBadge } from '@/shared/components/section-badge';
+import { ScrollReveal } from '@/shared/components/scroll-reveal';
+import { FEATURED_PROJECTS } from '@/features/projects/constants/projects';
+import { ProjectCard } from '@/features/projects/components/project-card';
+import { ProjectCompactCard } from '@/features/projects/components/project-compact-card';
 
 const FEATURED_COUNT = 3;
 

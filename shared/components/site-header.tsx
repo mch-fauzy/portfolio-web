@@ -1,12 +1,12 @@
-"use client";
+'use client';
 
-import { useState } from "react";
-import Link from "next/link";
-import { Menu, X } from "lucide-react";
-import { NAV_ITEMS } from "@/shared/constants/navigation";
-import { cn } from "@/shared/utils/cn";
-import { Container } from "@/shared/components/container";
-import { Button } from "@/shared/components/ui/button";
+import { useState } from 'react';
+import Link from 'next/link';
+import { Menu, X } from 'lucide-react';
+import { NAV_ITEMS } from '@/shared/constants/navigation';
+import { cn } from '@/shared/utils/cn';
+import { Container } from '@/shared/components/container';
+import { Button } from '@/shared/components/ui/button';
 
 export function SiteHeader() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -28,10 +28,10 @@ export function SiteHeader() {
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  "text-sm transition-colors",
-                  item.label === "Contact"
-                    ? "font-semibold text-primary hover:text-primary/80"
-                    : "text-muted-foreground hover:text-foreground"
+                  'text-sm transition-colors',
+                  item.label === 'Contact'
+                    ? 'font-semibold text-primary hover:text-primary/80'
+                    : 'text-muted-foreground hover:text-foreground',
                 )}
               >
                 {item.label}
@@ -46,11 +46,7 @@ export function SiteHeader() {
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label="Toggle menu"
           >
-            {mobileMenuOpen ? (
-              <X className="size-5" />
-            ) : (
-              <Menu className="size-5" />
-            )}
+            {mobileMenuOpen ? <X className="size-5" /> : <Menu className="size-5" />}
           </Button>
         </div>
 
@@ -61,10 +57,10 @@ export function SiteHeader() {
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  "block px-2 py-2 text-sm transition-colors",
-                  item.label === "Contact"
-                    ? "font-semibold text-primary"
-                    : "text-muted-foreground hover:text-foreground"
+                  'block px-2 py-2 text-sm transition-colors',
+                  item.label === 'Contact'
+                    ? 'font-semibold text-primary'
+                    : 'text-muted-foreground hover:text-foreground',
                 )}
                 onClick={() => setMobileMenuOpen(false)}
               >

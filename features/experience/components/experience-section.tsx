@@ -1,8 +1,8 @@
-import { Container } from "@/shared/components/container";
-import { SectionBadge } from "@/shared/components/section-badge";
-import { ScrollReveal } from "@/shared/components/scroll-reveal";
-import { EXPERIENCE } from "@/features/experience/constants/experience";
-import { TimelineCard } from "@/features/experience/components/timeline-card";
+import { Container } from '@/shared/components/container';
+import { SectionBadge } from '@/shared/components/section-badge';
+import { ScrollReveal } from '@/shared/components/scroll-reveal';
+import { EXPERIENCE } from '@/features/experience/constants/experience';
+import { TimelineCard } from '@/features/experience/components/timeline-card';
 
 export function ExperienceSection() {
   return (

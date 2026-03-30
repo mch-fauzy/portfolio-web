@@ -1,14 +1,14 @@
-import { Server, Monitor, Workflow, Sparkles } from "lucide-react";
-import { Container } from "@/shared/components/container";
-import { SectionBadge } from "@/shared/components/section-badge";
-import { ScrollReveal } from "@/shared/components/scroll-reveal";
-import { SKILLS } from "@/features/skills/constants/skills";
-import type { SkillCategoryName } from "@/features/skills/types/skills";
+import { Server, Monitor, Workflow, Sparkles } from 'lucide-react';
+import { Container } from '@/shared/components/container';
+import { SectionBadge } from '@/shared/components/section-badge';
+import { ScrollReveal } from '@/shared/components/scroll-reveal';
+import { SKILLS } from '@/features/skills/constants/skills';
+import type { SkillCategoryName } from '@/features/skills/types/skills';
 
 const iconByCategory: Record<SkillCategoryName, React.ReactNode> = {
   Backend: <Server className="size-4" />,
   Frontend: <Monitor className="size-4" />,
-  "DevOps & Tooling": <Workflow className="size-4" />,
+  'DevOps & Tooling': <Workflow className="size-4" />,
   Practices: <Sparkles className="size-4" />,
 };
 
@@ -21,17 +21,12 @@ export function SkillsSection() {
         <ScrollReveal>
           <div className="grid gap-4 md:grid-cols-2">
             {SKILLS.map((group) => (
-              <div
-                key={group.category}
-                className="rounded-lg border border-border bg-card p-5"
-              >
+              <div key={group.category} className="rounded-lg border border-border bg-card p-5">
                 <div className="mb-4 flex items-center gap-2.5">
                   <div className="flex size-7 items-center justify-center rounded-md bg-primary/10 text-primary">
                     {iconByCategory[group.category]}
                   </div>
-                  <h3 className="text-sm font-bold text-foreground">
-                    {group.category}
-                  </h3>
+                  <h3 className="text-sm font-bold text-foreground">{group.category}</h3>
                 </div>
                 <div className="flex flex-wrap gap-1.5">
                   {group.items.map((skill) => (

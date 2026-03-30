@@ -1,17 +1,17 @@
 'use client';
 
-import Image from "next/image";
-import { useEffect, useState } from "react";
-import type { ProjectMedia } from "@/features/projects/types/projects";
-import type { CarouselApi } from "@/shared/components/ui/carousel";
+import Image from 'next/image';
+import { useEffect, useState } from 'react';
+import type { ProjectMedia } from '@/features/projects/types/projects';
+import type { CarouselApi } from '@/shared/components/ui/carousel';
 import {
   Carousel,
   CarouselContent,
   CarouselItem,
   CarouselNext,
   CarouselPrevious,
-} from "@/shared/components/ui/carousel";
-import { cn } from "@/shared/utils/cn";
+} from '@/shared/components/ui/carousel';
+import { cn } from '@/shared/utils/cn';
 
 interface ProjectCarouselProps {
   readonly items: readonly ProjectMedia[];
@@ -33,10 +33,10 @@ export function ProjectCarousel({ items }: ProjectCarouselProps) {
     };
 
     handleSelect();
-    carouselApi.on("select", handleSelect);
+    carouselApi.on('select', handleSelect);
 
     return () => {
-      carouselApi.off("select", handleSelect);
+      carouselApi.off('select', handleSelect);
     };
   }, [carouselApi]);
 
@@ -71,7 +71,7 @@ export function ProjectCarousel({ items }: ProjectCarouselProps) {
       <Carousel
         className="group h-full"
         setApi={setCarouselApi}
-        opts={{ loop: true, align: "start" }}
+        opts={{ loop: true, align: 'start' }}
       >
         <CarouselContent className="h-full">
           {items.map((item) => (
@@ -110,10 +110,10 @@ export function ProjectCarousel({ items }: ProjectCarouselProps) {
             <span
               key={item.src}
               className={cn(
-                "h-1.5 w-1.5 rounded-full transition-all",
+                'h-1.5 w-1.5 rounded-full transition-all',
                 index === activeIndex
-                  ? "bg-primary shadow-[0_0_6px_hsl(var(--primary)/0.5)]"
-                  : "bg-muted-foreground/30"
+                  ? 'bg-primary shadow-[0_0_6px_hsl(var(--primary)/0.5)]'
+                  : 'bg-muted-foreground/30',
               )}
             />
           ))}

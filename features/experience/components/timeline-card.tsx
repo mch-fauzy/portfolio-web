@@ -1,9 +1,9 @@
-"use client";
+'use client';
 
-import { useState } from "react";
-import { ChevronDown } from "lucide-react";
-import { cn } from "@/shared/utils/cn";
-import type { ExperienceItem } from "@/features/experience/types/experience";
+import { useState } from 'react';
+import { ChevronDown } from 'lucide-react';
+import { cn } from '@/shared/utils/cn';
+import type { ExperienceItem } from '@/features/experience/types/experience';
 
 export function TimelineCard({
   item,
@@ -19,10 +19,10 @@ export function TimelineCard({
       {/* Timeline dot */}
       <div
         className={cn(
-          "absolute left-0 top-1.5 size-3 rounded-full",
+          'absolute left-0 top-1.5 size-3 rounded-full',
           isFirst
-            ? "bg-primary shadow-[0_0_12px_hsl(var(--primary)/0.5)]"
-            : "border-2 border-border bg-muted"
+            ? 'bg-primary shadow-[0_0_12px_hsl(var(--primary)/0.5)]'
+            : 'border-2 border-border bg-muted',
         )}
       />
 
@@ -33,7 +33,7 @@ export function TimelineCard({
         role="button"
         tabIndex={0}
         onKeyDown={(e) => {
-          if (e.key === "Enter" || e.key === " ") {
+          if (e.key === 'Enter' || e.key === ' ') {
             e.preventDefault();
             setExpanded(!expanded);
           }
@@ -41,12 +41,9 @@ export function TimelineCard({
       >
         <div className="flex items-start justify-between">
           <div>
-            <h3 className="text-sm font-bold text-foreground sm:text-base">
-              {item.role}
-            </h3>
+            <h3 className="text-sm font-bold text-foreground sm:text-base">{item.role}</h3>
             <p className="mt-1 text-xs text-muted-foreground">
-              {item.company} &middot; {item.employmentType} &middot;{" "}
-              {item.period}
+              {item.company} &middot; {item.employmentType} &middot; {item.period}
             </p>
           </div>
           <div className="flex items-center gap-2">
@@ -57,8 +54,8 @@ export function TimelineCard({
             )}
             <ChevronDown
               className={cn(
-                "size-4 text-muted-foreground transition-transform",
-                expanded && "rotate-180"
+                'size-4 text-muted-foreground transition-transform',
+                expanded && 'rotate-180',
               )}
             />
           </div>

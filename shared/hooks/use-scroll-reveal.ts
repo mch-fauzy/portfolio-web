@@ -1,6 +1,6 @@
-"use client";
+'use client';
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from 'react';
 
 export function useScrollReveal(threshold = 0.2) {
   const ref = useRef<HTMLDivElement>(null);
@@ -17,7 +17,7 @@ export function useScrollReveal(threshold = 0.2) {
           observer.unobserve(element);
         }
       },
-      { threshold }
+      { threshold },
     );
 
     observer.observe(element);

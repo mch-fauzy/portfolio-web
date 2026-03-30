@@ -1,7 +1,7 @@
-"use client";
+'use client';
 
-import { cn } from "@/shared/utils/cn";
-import { useScrollReveal } from "@/shared/hooks/use-scroll-reveal";
+import { cn } from '@/shared/utils/cn';
+import { useScrollReveal } from '@/shared/hooks/use-scroll-reveal';
 
 export function ScrollReveal({
   children,
@@ -16,11 +16,9 @@ export function ScrollReveal({
     <div
       ref={ref}
       className={cn(
-        "transition-all duration-500",
-        isVisible
-          ? "translate-y-0 opacity-100"
-          : "translate-y-6 opacity-0",
-        className
+        'transition-all duration-500',
+        isVisible ? 'translate-y-0 opacity-100' : 'translate-y-6 opacity-0',
+        className,
       )}
     >
       {children}

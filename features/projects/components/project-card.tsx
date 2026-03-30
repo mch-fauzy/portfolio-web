@@ -1,11 +1,11 @@
-"use client";
+'use client';
 
-import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
-import type { ProjectItem } from "@/features/projects/types/projects";
-import { Button } from "@/shared/components/ui/button";
-import { ProjectCarousel } from "@/features/projects/components/project-carousel";
-import { getInitials } from "@/features/projects/utils/get-initials";
+import Link from 'next/link';
+import { ArrowUpRight } from 'lucide-react';
+import type { ProjectItem } from '@/features/projects/types/projects';
+import { Button } from '@/shared/components/ui/button';
+import { ProjectCarousel } from '@/features/projects/components/project-carousel';
+import { getInitials } from '@/features/projects/utils/get-initials';
 
 export function ProjectCard({ project }: { readonly project: ProjectItem }) {
   const initials = getInitials(project.name);
@@ -18,9 +18,7 @@ export function ProjectCard({ project }: { readonly project: ProjectItem }) {
           <ProjectCarousel items={project.galleries} />
         ) : (
           <div className="flex h-full items-center justify-center bg-gradient-to-br from-primary/10 to-card">
-            <span className="font-display text-4xl font-black text-primary/15">
-              {initials}
-            </span>
+            <span className="font-display text-4xl font-black text-primary/15">{initials}</span>
           </div>
         )}
       </div>
@@ -28,9 +26,7 @@ export function ProjectCard({ project }: { readonly project: ProjectItem }) {
       {/* Content */}
       <div className="p-5">
         <h3 className="text-lg font-bold text-foreground">{project.name}</h3>
-        <p className="mt-1 text-xs text-muted-foreground line-clamp-2">
-          {project.description}
-        </p>
+        <p className="mt-1 text-xs text-muted-foreground line-clamp-2">{project.description}</p>
 
         {/* Impact */}
         <p className="mt-3 border-t border-border pt-3 text-xs font-semibold text-primary">

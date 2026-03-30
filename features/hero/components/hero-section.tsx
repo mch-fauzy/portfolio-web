@@ -1,15 +1,15 @@
-import Image from "next/image";
-import Link from "next/link";
-import { Container } from "@/shared/components/container";
-import { Button } from "@/shared/components/ui/button";
-import { HERO_PROFILE_IMAGE } from "@/features/hero/constants/hero";
-import { HeroMetrics } from "@/features/hero/components/hero-metrics";
+import Image from 'next/image';
+import Link from 'next/link';
+import { Container } from '@/shared/components/container';
+import { Button } from '@/shared/components/ui/button';
+import { HERO_PROFILE_IMAGE } from '@/features/hero/constants/hero';
+import { HeroMetrics } from '@/features/hero/components/hero-metrics';
 
-const DELAY_0 = { animationDelay: "0ms" } as const;
-const DELAY_80 = { animationDelay: "80ms" } as const;
-const DELAY_160 = { animationDelay: "160ms" } as const;
-const DELAY_240 = { animationDelay: "240ms" } as const;
-const DELAY_400 = { animationDelay: "400ms" } as const;
+const DELAY_0 = { animationDelay: '0ms' } as const;
+const DELAY_80 = { animationDelay: '80ms' } as const;
+const DELAY_160 = { animationDelay: '160ms' } as const;
+const DELAY_240 = { animationDelay: '240ms' } as const;
+const DELAY_400 = { animationDelay: '400ms' } as const;
 
 export function HeroSection() {
   return (
@@ -43,15 +43,15 @@ export function HeroSection() {
               className="animate-hero-enter mt-5 max-w-md text-sm leading-relaxed text-muted-foreground sm:text-base"
               style={DELAY_160}
             >
-              Backend engineer crafting robust APIs, system integrations, and
-              scalable architectures.
+              Backend engineer crafting robust APIs, system integrations, and scalable
+              architectures.
             </p>
 
-            <div
-              className="animate-hero-enter mt-8 flex gap-3"
-              style={DELAY_240}
-            >
-              <Button asChild className="rounded-sm px-6 text-sm font-bold uppercase tracking-wider">
+            <div className="animate-hero-enter mt-8 flex gap-3" style={DELAY_240}>
+              <Button
+                asChild
+                className="rounded-sm px-6 text-sm font-bold uppercase tracking-wider"
+              >
                 <Link href="#projects">View Work</Link>
               </Button>
               <Button
