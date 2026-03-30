@@ -79,6 +79,7 @@ Single route at `app/(home)/page.tsx` using a route group. Navigation is anchor-
 
 ## Conventions
 
+- **Conditional rendering**: use ternary `condition ? <X /> : null`, not `&&`
 - **Named exports only** — no default exports
 - **Path alias**: `@/*` maps to project root
 - **TypeScript strict mode** enabled
