@@ -10,6 +10,3 @@ export interface SectionBadgeProps {
   readonly className?: string;
 }
 
-export interface SiteHeaderProps {}
-
-export interface SiteFooterProps {}
