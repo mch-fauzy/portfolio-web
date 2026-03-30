@@ -1,29 +1,22 @@
-import { cn } from "@/shared/utils/cn";
-import { Badge } from "@/shared/components/ui/badge";
-import type { SectionBadgeProps } from "@/shared/types/components.types";
+import { cn } from '@/shared/utils/cn';
+import type { SectionBadgeProps } from '@/shared/types/components';
 
 export function SectionBadge({
   eyebrow,
   title,
   description,
-  align = "left",
+  align = 'left',
   className,
 }: SectionBadgeProps) {
-  const alignment = align === "center" ? "items-center text-center" : "items-start text-left";
-
   return (
-    <div className={cn("flex flex-col gap-4", alignment, className)}>
-      <Badge variant="outline" className="uppercase tracking-widest">
+    <div className={cn('mb-12', align === 'center' && 'text-center', className)}>
+      <span className="mb-3 inline-block font-mono text-xs font-semibold uppercase tracking-[0.25em] text-primary">
         {eyebrow}
-      </Badge>
-      <div className="space-y-3">
-        <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">{title}</h2>
-        {description ? (
-          <p className="max-w-2xl text-balance text-base text-muted-foreground sm:text-lg">
-            {description}
-          </p>
-        ) : null}
-      </div>
+      </span>
+      <h2 className="font-display text-3xl font-extrabold tracking-tight sm:text-4xl">{title}</h2>
+      {description ? (
+        <p className="mt-3 max-w-2xl text-sm text-muted-foreground">{description}</p>
+      ) : null}
     </div>
   );
 }
