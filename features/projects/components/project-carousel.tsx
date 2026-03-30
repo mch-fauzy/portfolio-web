@@ -14,16 +14,14 @@ import {
 import { cn } from "@/shared/utils/cn";
 
 interface ProjectCarouselProps {
-  readonly mediaItems: readonly ProjectMedia[];
-  readonly initials: string;
+  readonly items: readonly ProjectMedia[];
 }
 
 const CAROUSEL_AUTOPLAY_DELAY_MS = 5000;
 
-export function ProjectCarousel({ mediaItems, initials }: ProjectCarouselProps) {
+export function ProjectCarousel({ items }: ProjectCarouselProps) {
   const [carouselApi, setCarouselApi] = useState<CarouselApi | null>(null);
   const [activeIndex, setActiveIndex] = useState(0);
-  const hasMedia = mediaItems.length > 0;
 
   useEffect(() => {
     if (!carouselApi) {
@@ -48,10 +46,10 @@ export function ProjectCarousel({ mediaItems, initials }: ProjectCarouselProps) 
     }
     carouselApi.scrollTo(0);
     setActiveIndex(0);
-  }, [carouselApi, mediaItems.length]);
+  }, [carouselApi, items.length]);
 
   useEffect(() => {
-    if (!carouselApi || mediaItems.length <= 1) {
+    if (!carouselApi || items.length <= 1) {
       return;
     }
 
@@ -66,31 +64,19 @@ export function ProjectCarousel({ mediaItems, initials }: ProjectCarouselProps) 
     return () => {
       window.clearInterval(id);
     };
-  }, [carouselApi, mediaItems.length]);
-
-  if (!hasMedia) {
-    return (
-      <div className="relative aspect-[16/9] overflow-hidden border-b border-border/70 bg-gradient-to-br from-muted/60 via-muted/30 to-background">
-        <div className="absolute inset-0 flex items-center justify-center">
-          <span className="text-4xl font-semibold tracking-widest text-muted-foreground/80">
-            {initials}
-          </span>
-        </div>
-      </div>
-    );
-  }
+  }, [carouselApi, items.length]);
 
   return (
-    <div className="relative border-b border-border/70">
+    <div className="relative h-full">
       <Carousel
-        className="group"
+        className="group h-full"
         setApi={setCarouselApi}
         opts={{ loop: true, align: "start" }}
       >
         <CarouselContent className="h-full">
-          {mediaItems.map((item) => (
+          {items.map((item) => (
             <CarouselItem key={item.src} className="h-full basis-full">
-              <div className="relative aspect-[16/9] overflow-hidden bg-muted/30">
+              <div className="relative aspect-video overflow-hidden bg-muted/30">
                 <Image
                   src={item.src}
                   alt={item.alt}
@@ -99,36 +85,35 @@ export function ProjectCarousel({ mediaItems, initials }: ProjectCarouselProps) 
                   sizes="(min-width: 1280px) 520px, (min-width: 768px) 45vw, 90vw"
                   priority={item.priority}
                 />
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-background/90 via-background/15 to-transparent" />
               </div>
             </CarouselItem>
           ))}
         </CarouselContent>
-        {mediaItems.length > 1 ? (
+        {items.length > 1 ? (
           <>
             <CarouselPrevious
               variant="ghost"
               size="icon"
-              className="left-2 rounded-full border border-white/40 bg-[#1f2937e6] text-white shadow-lg shadow-black/50 backdrop-blur-sm transition focus-visible:ring-2 focus-visible:ring-white/70"
+              className="left-2 rounded-full border border-border bg-background/80 shadow-lg backdrop-blur-sm transition focus-visible:ring-2 focus-visible:ring-ring"
             />
             <CarouselNext
               variant="ghost"
               size="icon"
-              className="right-2 rounded-full border border-white/40 bg-[#1f2937e6] text-white shadow-lg shadow-black/50 backdrop-blur-sm transition focus-visible:ring-2 focus-visible:ring-white/70"
+              className="right-2 rounded-full border border-border bg-background/80 shadow-lg backdrop-blur-sm transition focus-visible:ring-2 focus-visible:ring-ring"
             />
           </>
         ) : null}
       </Carousel>
-      {mediaItems.length > 1 ? (
-        <div className="absolute bottom-4 left-1/2 flex -translate-x-1/2 items-center gap-2 rounded-full border border-white/40 bg-black/75 px-5 py-1.5 shadow shadow-black/50 backdrop-blur-sm">
-          {mediaItems.map((item, index) => (
+      {items.length > 1 ? (
+        <div className="absolute bottom-3 left-1/2 flex -translate-x-1/2 items-center gap-1.5">
+          {items.map((item, index) => (
             <span
               key={item.src}
               className={cn(
-                "h-2.5 w-2.5 rounded-full border transition-all",
+                "h-1.5 w-1.5 rounded-full transition-all",
                 index === activeIndex
-                  ? "border-white bg-white shadow-[0_0_0_4px_rgba(255,255,255,0.45)]"
-                  : "border-white/60 bg-white/30"
+                  ? "bg-primary shadow-[0_0_6px_hsl(var(--primary)/0.5)]"
+                  : "bg-muted-foreground/30"
               )}
             />
           ))}
