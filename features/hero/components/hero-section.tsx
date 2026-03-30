@@ -119,6 +119,7 @@ export function HeroSection() {
                 width={heroProfileImage.width}
                 height={heroProfileImage.height}
                 alt={heroProfileImage.alt}
+                sizes="(min-width: 1024px) 384px, (min-width: 640px) 320px, 256px"
                 priority
                 className="relative size-64 rounded-full border-2 border-border object-cover shadow-2xl sm:size-80 lg:size-96"
               />

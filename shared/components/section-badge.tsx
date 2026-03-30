@@ -22,11 +22,11 @@ export function SectionBadge({
       <h2 className="font-display text-3xl font-extrabold tracking-tight sm:text-4xl">
         {title}
       </h2>
-      {description && (
+      {description ? (
         <p className="mt-3 max-w-2xl text-sm text-muted-foreground">
           {description}
         </p>
-      )}
+      ) : null}
     </div>
   );
 }

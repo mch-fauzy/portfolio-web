@@ -54,7 +54,7 @@ export function SiteHeader() {
           </Button>
         </div>
 
-        {mobileMenuOpen && (
+        {mobileMenuOpen ? (
           <nav className="border-t border-border pb-4 md:hidden">
             {navItems.map((item) => (
               <Link
@@ -72,7 +72,7 @@ export function SiteHeader() {
               </Link>
             ))}
           </nav>
-        )}
+        ) : null}
       </Container>
     </header>
   );

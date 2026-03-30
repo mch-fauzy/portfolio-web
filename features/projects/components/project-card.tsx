@@ -54,7 +54,7 @@ export function ProjectCard({ project }: { readonly project: ProjectItem }) {
         </div>
 
         {/* Demo link */}
-        {project.href && (
+        {project.href ? (
           <Button
             asChild
             variant="outline"
@@ -66,7 +66,7 @@ export function ProjectCard({ project }: { readonly project: ProjectItem }) {
               <ArrowUpRight className="ml-1 size-3 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
             </Link>
           </Button>
-        )}
+        ) : null}
       </div>
     </div>
   );

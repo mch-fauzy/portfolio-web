@@ -25,13 +25,13 @@ export function ProjectsSection() {
           </div>
 
           {/* Compact grid for remaining */}
-          {rest.length > 0 && (
+          {rest.length > 0 ? (
             <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {rest.map((project) => (
                 <ProjectCompactCard key={project.name} project={project} />
               ))}
             </div>
-          )}
+          ) : null}
         </ScrollReveal>
       </Container>
     </section>

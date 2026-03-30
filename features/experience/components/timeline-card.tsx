@@ -64,15 +64,15 @@ export function TimelineCard({
           </div>
         </div>
 
-        {expanded && (
+        {expanded ? (
           <div className="mt-4 border-t border-border pt-4">
-            {item.summary && (
+            {item.summary ? (
               <p className="mb-3 text-xs leading-relaxed text-muted-foreground sm:text-sm">
                 {item.summary}
               </p>
-            )}
+            ) : null}
 
-            {item.achievements.length > 0 && (
+            {item.achievements.length > 0 ? (
               <ul className="mb-4 space-y-1.5">
                 {item.achievements.map((achievement) => (
                   <li
@@ -84,7 +84,7 @@ export function TimelineCard({
                   </li>
                 ))}
               </ul>
-            )}
+            ) : null}
 
             <div className="flex flex-wrap gap-1.5">
               {item.tech.map((tech) => (
@@ -97,7 +97,7 @@ export function TimelineCard({
               ))}
             </div>
           </div>
-        )}
+        ) : null}
       </div>
     </div>
   );
