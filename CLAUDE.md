@@ -9,7 +9,7 @@ npm run dev          # Start dev server on localhost:3000
 npm run build        # Production build (also catches type errors)
 npm run start        # Serve production build
 npm run lint         # ESLint (flat config, Next.js core-web-vitals + typescript)
-npx shadcn@latest add <component>  # Install a shadcn/ui component
+npx shadcn@latest add <component>  # Install a shadcn/ui component (installs to shared/components/ui/)
 ```
 
 No test runner is configured yet. `npm run build` is the primary way to verify correctness.
@@ -20,22 +20,28 @@ Single-page portfolio built with **Next.js 15 App Router**, **React 19**, **Tail
 
 ### Data Flow
 
-All portfolio content lives in `lib/portfolio-data.ts` — this is the single source of truth for hero metrics, experience, projects, skills, navigation items, and social links. Types are in `types/portfolio.ts` using `readonly` interfaces. To update site content, edit this one file.
+Each feature owns its data in `features/*/constants/` with types in `features/*/types/`. Shared navigation data lives in `shared/constants/`. To update site content, edit the constants file for the relevant feature.
 
-App branding (name, description, URL) is driven by environment variables via `configs/config.ts`. Copy `.env.example` to `.env` for local development.
+App branding (name, description, URL) is driven by environment variables via `shared/lib/app-config.ts`. Copy `.env.example` to `.env` for local development.
 
 ### Component Organization
 
 ```
-components/
-  shared/
-    sections/    # Page sections (hero, about, experience, projects, skills, contact)
-    header/      # SiteHeader (client component — mobile menu state)
-    footer/      # SiteFooter
-    theme/       # ThemeProvider + ThemeToggle (next-themes)
-    navigation/  # BackToTop
-    container/   # Layout wrapper
-  ui/            # shadcn/ui primitives (badge, button, card, carousel, etc.)
+features/           # One folder per domain section
+  hero/             # components/, constants/, types/
+  about/
+  experience/
+  projects/         # Has 3 components (section, card, carousel)
+  skills/
+  contact/
+shared/
+  components/
+    ui/             # shadcn/ui primitives (badge, button, card, carousel)
+    (app-level)     # site-header, site-footer, back-to-top, theme, section-badge, container
+  constants/        # Navigation data (navItems, socialLinks)
+  lib/              # Configured instances (appConfig)
+  utils/            # Pure utilities (cn)
+  types/            # Shared types (navigation, component props)
 ```
 
 ### Server vs Client Components
@@ -50,7 +56,7 @@ Single route at `app/(home)/page.tsx` using a route group. Navigation is anchor-
 
 - Tailwind CSS v4 via `@tailwindcss/postcss` plugin (no `tailwind.config.ts` — config is in `styles/globals.css`)
 - CSS variables for theming (light/dark via `next-themes`)
-- `cn()` helper from `lib/utils.ts` (clsx + tailwind-merge) for conditional classes
+- `cn()` helper from `shared/utils/cn.ts` (clsx + tailwind-merge) for conditional classes
 - Mobile-first responsive design
 
 ## Conventions
@@ -62,3 +68,4 @@ Single route at `app/(home)/page.tsx` using a route group. Navigation is anchor-
 - **No `any`**: use `unknown`, generics, or precise types
 - Prefer `const` over `let`, never `var`
 - Node.js >= 20.11.1 (README recommends 22.x)
+- **Pattern B unidirectional flow**: `shared/ → features/ → app/`. No cross-feature imports.
