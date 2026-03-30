@@ -1,6 +1,6 @@
 import type { NavItem, SocialLink } from "@/shared/types/navigation";
 
-export const navItems: readonly NavItem[] = [
+export const NAV_ITEMS: readonly NavItem[] = [
   { label: "About", href: "#about" },
   { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
@@ -8,7 +8,7 @@ export const navItems: readonly NavItem[] = [
   { label: "Contact", href: "#contact" },
 ];
 
-export const socialLinks: readonly SocialLink[] = [
+export const SOCIAL_LINKS: readonly SocialLink[] = [
   {
     label: "GitHub",
     href: "https://github.com/mch-fauzy",

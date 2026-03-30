@@ -1,7 +1,7 @@
 import { Container } from "@/shared/components/container";
 import { SectionBadge } from "@/shared/components/section-badge";
 import { ScrollReveal } from "@/shared/components/scroll-reveal";
-import { experience } from "@/features/experience/constants/experience";
+import { EXPERIENCE } from "@/features/experience/constants/experience";
 import { TimelineCard } from "@/features/experience/components/timeline-card";
 
 export function ExperienceSection() {
@@ -16,7 +16,7 @@ export function ExperienceSection() {
             {/* Timeline line */}
             <div className="absolute left-[5px] top-2 bottom-2 w-px bg-gradient-to-b from-primary to-border" />
 
-            {experience.map((item, index) => (
+            {EXPERIENCE.map((item, index) => (
               <TimelineCard key={item.company} item={item} isFirst={index === 0} />
             ))}
           </div>

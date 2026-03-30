@@ -1,6 +1,6 @@
 import type { ProjectItem } from "@/features/projects/types/projects";
 
-export const featuredProjects: readonly ProjectItem[] = [
+export const FEATURED_PROJECTS: readonly ProjectItem[] = [
   {
     name: "Autogate SEZ Gresik",
     description:

@@ -1,6 +1,6 @@
 import type { SkillCategory } from "@/features/skills/types/skills";
 
-export const skills: readonly SkillCategory[] = [
+export const SKILLS: readonly SkillCategory[] = [
   {
     category: "Backend",
     items: [

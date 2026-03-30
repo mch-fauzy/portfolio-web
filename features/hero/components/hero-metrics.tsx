@@ -2,7 +2,7 @@
 
 import { useScrollReveal } from "@/shared/hooks/use-scroll-reveal";
 import { useCountUp } from "@/shared/hooks/use-count-up";
-import { heroMetrics } from "@/features/hero/constants/hero";
+import { HERO_METRICS } from "@/features/hero/constants/hero";
 
 const HERO_SCROLL_THRESHOLD = 0.1;
 
@@ -44,7 +44,7 @@ export function HeroMetrics() {
       className="animate-hero-enter mt-10 flex flex-wrap gap-6 border-t border-border pt-6 sm:gap-8"
       style={DELAY_320}
     >
-      {heroMetrics.map((metric) => (
+      {HERO_METRICS.map((metric) => (
         <MetricCounter
           key={metric.label}
           value={metric.value}

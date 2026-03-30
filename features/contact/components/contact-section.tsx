@@ -3,8 +3,8 @@ import { Container } from "@/shared/components/container";
 import { SectionBadge } from "@/shared/components/section-badge";
 import { ScrollReveal } from "@/shared/components/scroll-reveal";
 import { Button } from "@/shared/components/ui/button";
-import { contact } from "@/features/contact/constants/contact";
-import { socialLinks } from "@/shared/constants/navigation";
+import { CONTACT } from "@/features/contact/constants/contact";
+import { SOCIAL_LINKS } from "@/shared/constants/navigation";
 
 export function ContactSection() {
   return (
@@ -25,12 +25,12 @@ export function ContactSection() {
               asChild
               className="rounded-sm px-8 text-sm font-bold uppercase tracking-wider"
             >
-              <Link href={`mailto:${contact.email}`}>Get in Touch</Link>
+              <Link href={`mailto:${CONTACT.email}`}>Get in Touch</Link>
             </Button>
 
             {/* Social links */}
             <div className="mt-10 flex items-center justify-center gap-4 border-t border-border pt-8">
-              {socialLinks.map((link) => (
+              {SOCIAL_LINKS.map((link) => (
                 <Link
                   key={link.label}
                   href={link.href}

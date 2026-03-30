@@ -2,9 +2,9 @@ import { Container } from "@/shared/components/container";
 import { SectionBadge } from "@/shared/components/section-badge";
 import { ScrollReveal } from "@/shared/components/scroll-reveal";
 import {
-  availability,
-  quickFacts,
-  primaryLanguages,
+  AVAILABILITY,
+  QUICK_FACTS,
+  PRIMARY_LANGUAGES,
 } from "@/features/about/constants/about";
 
 export function AboutSection() {
@@ -37,7 +37,7 @@ export function AboutSection() {
             </span>
 
             <div className="space-y-5">
-              {quickFacts.map((fact) => (
+              {QUICK_FACTS.map((fact) => (
                 <div key={fact.label}>
                   <p className="text-[10px] uppercase tracking-wider text-muted-foreground/80">
                     {fact.label}
@@ -56,7 +56,7 @@ export function AboutSection() {
                 <div className="mt-1 flex items-center gap-2">
                   <span className="size-2 rounded-full bg-success shadow-[0_0_8px_hsl(var(--success)/0.5)]" />
                   <span className="text-sm font-semibold text-success">
-                    {availability.note}
+                    {AVAILABILITY.note}
                   </span>
                 </div>
               </div>
@@ -67,7 +67,7 @@ export function AboutSection() {
                   Languages
                 </p>
                 <div className="flex flex-wrap gap-2">
-                  {primaryLanguages.map((lang) => (
+                  {PRIMARY_LANGUAGES.map((lang) => (
                     <span
                       key={lang}
                       className="rounded-sm border border-primary/30 px-2.5 py-1 text-xs text-primary"

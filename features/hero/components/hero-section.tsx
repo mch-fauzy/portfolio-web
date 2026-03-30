@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/shared/components/container";
 import { Button } from "@/shared/components/ui/button";
-import { heroProfileImage } from "@/features/hero/constants/hero";
+import { HERO_PROFILE_IMAGE } from "@/features/hero/constants/hero";
 import { HeroMetrics } from "@/features/hero/components/hero-metrics";
 
 const DELAY_0 = { animationDelay: "0ms" } as const;
@@ -73,10 +73,10 @@ export function HeroSection() {
             <div className="relative">
               <div className="absolute -inset-4 rounded-full bg-primary/10 blur-2xl" />
               <Image
-                src={heroProfileImage.src}
-                width={heroProfileImage.width}
-                height={heroProfileImage.height}
-                alt={heroProfileImage.alt}
+                src={HERO_PROFILE_IMAGE.src}
+                width={HERO_PROFILE_IMAGE.width}
+                height={HERO_PROFILE_IMAGE.height}
+                alt={HERO_PROFILE_IMAGE.alt}
                 sizes="(min-width: 1024px) 384px, (min-width: 640px) 320px, 256px"
                 priority
                 className="relative size-64 rounded-full border-2 border-border object-cover shadow-2xl sm:size-80 lg:size-96"

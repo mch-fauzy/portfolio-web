@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Container } from "@/shared/components/container";
-import { socialLinks } from "@/shared/constants/navigation";
+import { SOCIAL_LINKS } from "@/shared/constants/navigation";
 
 export function SiteFooter() {
   return (
@@ -11,7 +11,7 @@ export function SiteFooter() {
             &copy; {new Date().getFullYear()} Muchamad Fauzy
           </p>
           <div className="flex items-center gap-4">
-            {socialLinks.map((link) => (
+            {SOCIAL_LINKS.map((link) => (
               <Link
                 key={link.label}
                 href={link.href}

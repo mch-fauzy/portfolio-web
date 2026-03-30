@@ -2,7 +2,7 @@ import { Server, Monitor, Workflow, Sparkles } from "lucide-react";
 import { Container } from "@/shared/components/container";
 import { SectionBadge } from "@/shared/components/section-badge";
 import { ScrollReveal } from "@/shared/components/scroll-reveal";
-import { skills } from "@/features/skills/constants/skills";
+import { SKILLS } from "@/features/skills/constants/skills";
 import type { SkillCategoryName } from "@/features/skills/types/skills";
 
 const iconByCategory: Record<SkillCategoryName, React.ReactNode> = {
@@ -20,7 +20,7 @@ export function SkillsSection() {
 
         <ScrollReveal>
           <div className="grid gap-4 md:grid-cols-2">
-            {skills.map((group) => (
+            {SKILLS.map((group) => (
               <div
                 key={group.category}
                 className="rounded-lg border border-border bg-card p-5"

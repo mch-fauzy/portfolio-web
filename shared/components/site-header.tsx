@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
-import { navItems } from "@/shared/constants/navigation";
+import { NAV_ITEMS } from "@/shared/constants/navigation";
 import { cn } from "@/shared/utils/cn";
 import { Container } from "@/shared/components/container";
 import { Button } from "@/shared/components/ui/button";
@@ -23,7 +23,7 @@ export function SiteHeader() {
           </Link>
 
           <nav className="hidden items-center gap-6 md:flex">
-            {navItems.map((item) => (
+            {NAV_ITEMS.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
@@ -56,7 +56,7 @@ export function SiteHeader() {
 
         {mobileMenuOpen ? (
           <nav className="border-t border-border pb-4 md:hidden">
-            {navItems.map((item) => (
+            {NAV_ITEMS.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}

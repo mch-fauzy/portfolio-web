@@ -1,15 +1,15 @@
 import { Container } from "@/shared/components/container";
 import { SectionBadge } from "@/shared/components/section-badge";
 import { ScrollReveal } from "@/shared/components/scroll-reveal";
-import { featuredProjects } from "@/features/projects/constants/projects";
+import { FEATURED_PROJECTS } from "@/features/projects/constants/projects";
 import { ProjectCard } from "@/features/projects/components/project-card";
 import { ProjectCompactCard } from "@/features/projects/components/project-compact-card";
 
 const FEATURED_COUNT = 3;
 
 export function ProjectsSection() {
-  const featured = featuredProjects.slice(0, FEATURED_COUNT);
-  const rest = featuredProjects.slice(FEATURED_COUNT);
+  const featured = FEATURED_PROJECTS.slice(0, FEATURED_COUNT);
+  const rest = FEATURED_PROJECTS.slice(FEATURED_COUNT);
 
   return (
     <section id="projects" className="py-24">

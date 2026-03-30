@@ -1,6 +1,6 @@
 import type { ExperienceItem } from "@/features/experience/types/experience";
 
-export const experience: readonly ExperienceItem[] = [
+export const EXPERIENCE: readonly ExperienceItem[] = [
   {
     company: "DOT Indonesia",
     role: "Backend Engineer",

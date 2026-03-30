@@ -1,6 +1,6 @@
 import type { Metric, ProfileImage } from "@/features/hero/types/hero";
 
-export const heroMetrics: readonly Metric[] = [
+export const HERO_METRICS: readonly Metric[] = [
   {
     label: "Integrated systems",
     value: "5+",
@@ -18,7 +18,7 @@ export const heroMetrics: readonly Metric[] = [
   },
 ];
 
-export const heroProfileImage: ProfileImage = {
+export const HERO_PROFILE_IMAGE: ProfileImage = {
   src: "/images/muchamad-fauzy.webp",
   width: 500,
   height: 500,
