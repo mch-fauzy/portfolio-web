@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
-import { ThemeProvider } from "@/shared/components/theme-provider";
-import { appConfig } from "@/shared/lib/config";
+import { Geist, Geist_Mono, Syne } from "next/font/google";
 import "@/styles/globals.css";
+import { appConfig } from "@/shared/lib/config";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -16,24 +15,28 @@ const geistMono = Geist_Mono({
   display: "swap",
 });
 
+const syne = Syne({
+  subsets: ["latin"],
+  variable: "--font-syne",
+  weight: ["400", "500", "600", "700", "800"],
+});
+
 const metadataBase = (() => {
   try {
     return new URL(appConfig.url);
   } catch {
-    return undefined;
+    return new URL("http://localhost:3000");
   }
 })();
 
 export const metadata: Metadata = {
+  metadataBase,
   title: appConfig.name,
   description: appConfig.description,
-  metadataBase,
   openGraph: {
     title: appConfig.name,
     description: appConfig.description,
     url: appConfig.url,
-    type: "website",
-    locale: "en_US",
   },
 };
 
@@ -43,11 +46,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body className={`${geistSans.variable} ${geistMono.variable} bg-background text-foreground`}>
-        <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
-          {children}
-        </ThemeProvider>
+    <html lang="en" className="dark">
+      <body
+        className={`${geistSans.variable} ${geistMono.variable} ${syne.variable} font-sans antialiased`}
+      >
+        {children}
       </body>
     </html>
   );
