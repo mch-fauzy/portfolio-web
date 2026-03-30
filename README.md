@@ -23,9 +23,9 @@ Visit the live site at [https://mch-fauzy.vercel.app/](https://mch-fauzy.vercel.
 
 - Server-first architecture using App Router route groups and Server Components by default.
 - Reusable UI primitives (shadcn/ui) with a custom design system and responsive section layouts.
-- Content centralised in `lib/portfolio-data.ts` for quick copy updates across Hero, Experience, Projects, and Skills sections.
-- Dark/light theming via `next-themes`, including a floating back-to-top control that adapts to the active theme.
-- Type-safe config in `configs/config.ts` to keep branding information and metadata in sync.
+- Feature-based architecture with content owned per domain in `features/*/constants/` for independent updates across Hero, Experience, Projects, and Skills sections.
+- Dark-only theme with electric orange accent, floating back-to-top control, and smooth scroll-reveal animations.
+- Type-safe config in `shared/lib/config.ts` driven by environment variables to keep branding and metadata in sync.
 
 ## Getting Started
 
