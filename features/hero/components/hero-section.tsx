@@ -1,73 +1,128 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
 import { Container } from "@/shared/components/container";
 import { Button } from "@/shared/components/ui/button";
 import { heroMetrics, heroProfileImage } from "@/features/hero/constants/hero.constants";
+import { useScrollReveal } from "@/shared/hooks/use-scroll-reveal";
+import { useCountUp } from "@/shared/hooks/use-count-up";
+
+function MetricCounter({
+  value,
+  label,
+  isVisible,
+}: {
+  readonly value: string;
+  readonly label: string;
+  readonly isVisible: boolean;
+}) {
+  const numericMatch = value.match(/^(\d+)/);
+  const numericPart = numericMatch ? parseInt(numericMatch[1], 10) : 0;
+  const suffix = value.replace(/^\d+/, "");
+  const count = useCountUp(numericPart, isVisible);
+
+  return (
+    <div>
+      <span className="text-xl font-extrabold text-primary sm:text-2xl">
+        {numericPart > 0 ? count : ""}
+        {suffix}
+      </span>
+      <span className="ml-2 text-xs uppercase tracking-wider text-muted-foreground/60">
+        {label}
+      </span>
+    </div>
+  );
+}
 
 export function HeroSection() {
+  const { ref, isVisible } = useScrollReveal(0.1);
+
   return (
-    <section id="hero" className="relative overflow-hidden">
-      <Container className="flex flex-col gap-16 py-20 lg:flex-row lg:items-center">
-        <div className="flex-1 space-y-8">
-          <div className="inline-flex items-center gap-2 rounded-full border border-border px-4 py-2 text-xs font-medium uppercase tracking-widest text-muted-foreground">
-            Software Engineer · Backend & Platform
-          </div>
-          <div className="space-y-6">
-            <h1 className="text-4xl font-semibold tracking-tight text-balance sm:text-5xl lg:text-6xl">
-              Building reliable systems that keep operations moving.
+    <section id="hero" className="relative min-h-screen" ref={ref}>
+      {/* Background glow */}
+      <div className="pointer-events-none absolute inset-0 overflow-hidden">
+        <div className="absolute left-1/2 top-1/3 h-[500px] w-[500px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/5 blur-3xl" />
+      </div>
+
+      <Container className="relative flex min-h-screen items-center">
+        <div className="grid w-full gap-12 lg:grid-cols-[1.4fr_1fr] lg:gap-16">
+          {/* Left: Content */}
+          <div className="flex flex-col justify-center">
+            <span
+              className="animate-hero-enter mb-4 inline-block font-mono text-xs font-semibold uppercase tracking-[0.3em] text-primary"
+              style={{ animationDelay: "0ms" }}
+            >
+              Software Engineer
+            </span>
+
+            <h1
+              className="animate-hero-enter font-display text-4xl font-black leading-[1.05] tracking-tighter sm:text-5xl lg:text-6xl"
+              style={{ animationDelay: "80ms" }}
+            >
+              Building
+              <br />
+              systems that
+              <br />
+              <span className="text-primary">scale.</span>
             </h1>
-            <p className="max-w-2xl text-lg leading-relaxed text-muted-foreground">
-              Hi, I’m Muchamad Fauzy — a backend-leaning software engineer who collaborates with product and operations teams to ship resilient APIs, integrate external services, and translate business rules into dependable software. From port automation to project monitoring suites, I focus on giving operators real-time confidence in the systems they rely on, while staying comfortable owning frontend and full-stack delivery when teams need it.
+
+            <p
+              className="animate-hero-enter mt-5 max-w-md text-sm leading-relaxed text-muted-foreground sm:text-base"
+              style={{ animationDelay: "160ms" }}
+            >
+              Backend engineer crafting robust APIs, system integrations, and
+              scalable architectures.
             </p>
-          </div>
-          <div className="flex flex-wrap items-center gap-3">
-            <Button
-              asChild
-              size="lg"
-              variant="default"
-              className="rounded-full px-6 shadow-[0_12px_40px_-15px_rgba(82,118,234,0.7)]"
+
+            <div
+              className="animate-hero-enter mt-8 flex gap-3"
+              style={{ animationDelay: "240ms" }}
             >
-              <Link href="#contact">
-                Let’s collaborate
-                <ArrowUpRight className="ml-2 h-4 w-4" />
-              </Link>
-            </Button>
-            <Button
-              asChild
-              variant="outline"
-              size="lg"
-              className="rounded-full border-border/80 bg-background/80 px-6 text-sm font-medium transition hover:border-accent hover:text-accent"
-            >
-              <Link href="https://github.com/mch-fauzy" target="_blank" rel="noreferrer">
-                View GitHub
-                <ArrowUpRight className="ml-2 h-4 w-4" />
-              </Link>
-            </Button>
-          </div>
-        </div>
-        <div className="flex-1 space-y-6">
-          <div className="relative mx-auto aspect-square max-w-sm overflow-hidden rounded-[36px] border border-border/70 bg-gradient-to-br from-muted/40 to-background shadow-xl">
-            <Image
-              src={heroProfileImage.src}
-              alt={heroProfileImage.alt}
-              width={heroProfileImage.width}
-              height={heroProfileImage.height}
-              className="h-full w-full object-cover"
-              priority
-            />
-          </div>
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
-            {heroMetrics.map((metric) => (
-              <div
-                key={metric.label}
-                className="rounded-3xl border border-border/70 bg-card/70 px-5 py-4 text-sm backdrop-blur"
+              <Button asChild className="rounded-sm px-6 text-sm font-bold uppercase tracking-wider">
+                <Link href="#projects">View Work</Link>
+              </Button>
+              <Button
+                asChild
+                variant="outline"
+                className="rounded-sm border-border px-6 text-sm font-bold uppercase tracking-wider text-muted-foreground hover:border-primary hover:text-primary"
               >
-                <p className="text-2xl font-semibold text-foreground">{metric.value}</p>
-                <p className="mt-1 font-medium text-muted-foreground">{metric.label}</p>
-                <p className="mt-2 text-xs text-muted-foreground/80">{metric.description}</p>
-              </div>
-            ))}
+                <Link href="#contact">Contact</Link>
+              </Button>
+            </div>
+
+            {/* Metrics */}
+            <div
+              className="animate-hero-enter mt-10 flex flex-wrap gap-6 border-t border-border pt-6 sm:gap-8"
+              style={{ animationDelay: "320ms" }}
+            >
+              {heroMetrics.map((metric) => (
+                <MetricCounter
+                  key={metric.label}
+                  value={metric.value}
+                  label={metric.description}
+                  isVisible={isVisible}
+                />
+              ))}
+            </div>
+          </div>
+
+          {/* Right: Profile Image */}
+          <div
+            className="animate-hero-enter flex items-center justify-center lg:border-l lg:border-border lg:pl-16"
+            style={{ animationDelay: "400ms" }}
+          >
+            <div className="relative">
+              <div className="absolute -inset-4 rounded-full bg-primary/10 blur-2xl" />
+              <Image
+                src={heroProfileImage.src}
+                width={heroProfileImage.width}
+                height={heroProfileImage.height}
+                alt={heroProfileImage.alt}
+                priority
+                className="relative size-64 rounded-full border-2 border-border object-cover shadow-2xl sm:size-80 lg:size-96"
+              />
+            </div>
           </div>
         </div>
       </Container>
