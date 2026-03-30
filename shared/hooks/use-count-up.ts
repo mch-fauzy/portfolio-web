@@ -9,6 +9,7 @@ export function useCountUp(target: number, isVisible: boolean, duration = 1200) 
     if (!isVisible) return;
 
     const startTime = performance.now();
+    let rafId: number;
 
     function update(currentTime: number) {
       const elapsed = currentTime - startTime;
@@ -17,11 +18,12 @@ export function useCountUp(target: number, isVisible: boolean, duration = 1200) 
       setCount(Math.round(eased * target));
 
       if (progress < 1) {
-        requestAnimationFrame(update);
+        rafId = requestAnimationFrame(update);
       }
     }
 
-    requestAnimationFrame(update);
+    rafId = requestAnimationFrame(update);
+    return () => cancelAnimationFrame(rafId);
   }, [isVisible, target, duration]);
 
   return count;

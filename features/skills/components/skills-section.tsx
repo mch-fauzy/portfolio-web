@@ -3,8 +3,9 @@ import { Container } from "@/shared/components/container";
 import { SectionBadge } from "@/shared/components/section-badge";
 import { ScrollReveal } from "@/shared/components/scroll-reveal";
 import { skills } from "@/features/skills/constants/skills.constants";
+import type { SkillCategoryName } from "@/features/skills/types/skills.types";
 
-const iconByCategory: Record<string, React.ReactNode> = {
+const iconByCategory: Record<SkillCategoryName, React.ReactNode> = {
   Backend: <Server className="size-4" />,
   Frontend: <Monitor className="size-4" />,
   "DevOps & Tooling": <Workflow className="size-4" />,

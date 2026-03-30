@@ -1,17 +1,13 @@
 import Link from "next/link";
 import type { ProjectItem } from "@/features/projects/types/projects.types";
+import { getInitials } from "@/features/projects/utils/get-initials";
 
 export function ProjectCompactCard({
   project,
 }: {
   readonly project: ProjectItem;
 }) {
-  const initials = project.name
-    .split(" ")
-    .map((word) => word[0])
-    .join("")
-    .slice(0, 2)
-    .toUpperCase();
+  const initials = getInitials(project.name);
 
   const content = (
     <div className="group rounded-lg border border-border bg-card p-4 transition-all hover:-translate-y-1 hover:border-primary/40">

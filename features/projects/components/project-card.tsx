@@ -5,14 +5,10 @@ import { ArrowUpRight } from "lucide-react";
 import type { ProjectItem } from "@/features/projects/types/projects.types";
 import { Button } from "@/shared/components/ui/button";
 import { ProjectCarousel } from "@/features/projects/components/project-carousel";
+import { getInitials } from "@/features/projects/utils/get-initials";
 
 export function ProjectCard({ project }: { readonly project: ProjectItem }) {
-  const initials = project.name
-    .split(" ")
-    .map((word) => word[0])
-    .join("")
-    .slice(0, 2)
-    .toUpperCase();
+  const initials = getInitials(project.name);
 
   return (
     <div className="group overflow-hidden rounded-lg border border-border bg-card transition-all hover:-translate-y-1 hover:border-primary/40 hover:shadow-[0_8px_30px_hsl(var(--primary)/0.1)]">
