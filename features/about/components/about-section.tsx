@@ -1,32 +1,83 @@
 import { Container } from "@/shared/components/container";
 import { SectionBadge } from "@/shared/components/section-badge";
-import { availability } from "@/features/about/constants/about.constants";
+import {
+  availability,
+  quickFacts,
+  primaryLanguages,
+} from "@/features/about/constants/about.constants";
 
 export function AboutSection() {
   return (
-    <section id="about" className="border-t border-border/60 bg-background/70">
-      <Container className="grid gap-12 py-20 lg:grid-cols-[1.2fr_1fr] lg:items-start">
-        <div className="space-y-6">
-          <SectionBadge
-            eyebrow="About"
-            title="Engineer focused on resilient platforms"
-            description="I partner with product, ops, and infra teams to translate evolving requirements into maintainable backend or frontend solutions. I enjoy aligning constraints, keeping feedback loops short, and documenting decisions so teams can move faster with confidence."
-          />
-          <div className="space-y-4 text-base leading-relaxed text-muted-foreground">
+    <section id="about" className="py-24">
+      <Container>
+        <SectionBadge eyebrow="About" title="Who I am" />
+
+        <div className="grid gap-12 lg:grid-cols-2">
+          {/* Narrative */}
+          <div className="space-y-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
             <p>
-              My toolkit spans TypeScript, React, Golang, NestJS, Next.js, relational databases, message-driven patterns, and more. Lately I’ve paired secure access control at the JIIPE special economic zone with a project monitoring platform that connects React dashboards to Golang services.
+              A backend-focused software engineer with a passion for building
+              scalable systems, clean APIs, and cross-functional collaboration.
+              Currently working on IoT integration platforms and enterprise
+              backend systems.
             </p>
             <p>
-              Beyond feature delivery, I invest in developer experience—strengthening API contracts, shaping reusable UI patterns, and documenting decisions so teams can move faster without fire drills.
+              I specialize in Go and Node.js ecosystems, with experience
+              spanning system design, database optimization, and team enablement
+              across multiple squads.
             </p>
           </div>
+
+          {/* Quick Facts */}
+          <div className="rounded-lg border border-border bg-card p-6 sm:p-8">
+            <span className="mb-5 inline-block font-mono text-xs font-semibold uppercase tracking-[0.2em] text-primary">
+              Quick Facts
+            </span>
+
+            <div className="space-y-5">
+              {quickFacts.map((fact) => (
+                <div key={fact.label}>
+                  <p className="text-[10px] uppercase tracking-wider text-muted-foreground/60">
+                    {fact.label}
+                  </p>
+                  <p className="text-sm font-semibold text-foreground">
+                    {fact.value}
+                  </p>
+                </div>
+              ))}
+
+              {/* Availability */}
+              <div>
+                <p className="text-[10px] uppercase tracking-wider text-muted-foreground/60">
+                  Availability
+                </p>
+                <div className="mt-1 flex items-center gap-2">
+                  <span className="size-2 rounded-full bg-success shadow-[0_0_8px_hsl(var(--success)/0.5)]" />
+                  <span className="text-sm font-semibold text-success">
+                    {availability.note}
+                  </span>
+                </div>
+              </div>
+
+              {/* Languages */}
+              <div>
+                <p className="mb-2 text-[10px] uppercase tracking-wider text-muted-foreground/60">
+                  Languages
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  {primaryLanguages.map((lang) => (
+                    <span
+                      key={lang}
+                      className="rounded-sm border border-primary/30 px-2.5 py-1 text-xs text-primary"
+                    >
+                      {lang}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
-        <aside className="space-y-4 rounded-3xl border border-border bg-card/60 p-8 backdrop-blur">
-          <h3 className="text-xl font-semibold text-foreground">Availability</h3>
-          <p className="text-base leading-relaxed text-muted-foreground">
-            {availability.note}
-          </p>
-        </aside>
       </Container>
     </section>
   );
