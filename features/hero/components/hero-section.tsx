@@ -28,7 +28,7 @@ function MetricCounter({
         {numericPart > 0 ? count : ""}
         {suffix}
       </span>
-      <span className="ml-2 text-xs uppercase tracking-wider text-muted-foreground/60">
+      <span className="ml-2 text-xs uppercase tracking-wider text-muted-foreground/80">
         {label}
       </span>
     </div>

@@ -7,8 +7,8 @@ export function SiteFooter() {
     <footer className="border-t border-border py-6">
       <Container>
         <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
-          <p className="text-xs text-muted-foreground/60">
-            &copy; {new Date().getFullYear()} Muhammad C. Fauzy
+          <p className="text-xs text-muted-foreground/80">
+            &copy; {new Date().getFullYear()} Muchamad Fauzy
           </p>
           <div className="flex items-center gap-4">
             {socialLinks.map((link) => (
@@ -17,7 +17,7 @@ export function SiteFooter() {
                 href={link.href}
                 target={link.target}
                 rel={link.rel}
-                className="text-xs text-muted-foreground/60 transition-colors hover:text-primary"
+                className="text-xs text-muted-foreground/80 transition-colors hover:text-primary"
               >
                 {link.label}
               </Link>

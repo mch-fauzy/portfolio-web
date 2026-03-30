@@ -39,7 +39,7 @@ export function AboutSection() {
             <div className="space-y-5">
               {quickFacts.map((fact) => (
                 <div key={fact.label}>
-                  <p className="text-[10px] uppercase tracking-wider text-muted-foreground/60">
+                  <p className="text-[10px] uppercase tracking-wider text-muted-foreground/80">
                     {fact.label}
                   </p>
                   <p className="text-sm font-semibold text-foreground">
@@ -50,7 +50,7 @@ export function AboutSection() {
 
               {/* Availability */}
               <div>
-                <p className="text-[10px] uppercase tracking-wider text-muted-foreground/60">
+                <p className="text-[10px] uppercase tracking-wider text-muted-foreground/80">
                   Availability
                 </p>
                 <div className="mt-1 flex items-center gap-2">
@@ -63,7 +63,7 @@ export function AboutSection() {
 
               {/* Languages */}
               <div>
-                <p className="mb-2 text-[10px] uppercase tracking-wider text-muted-foreground/60">
+                <p className="mb-2 text-[10px] uppercase tracking-wider text-muted-foreground/80">
                   Languages
                 </p>
                 <div className="flex flex-wrap gap-2">
