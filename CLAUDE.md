@@ -19,13 +19,11 @@ No test runner is configured yet. `npm run build` is the primary way to verify c
 
 Copy `.env.example` to `.env` for local development. All variables have sensible defaults.
 
-| Variable | Purpose |
-|----------|---------|
-| `APP_NAME` | Site metadata title |
-| `APP_DESCRIPTION` | Site metadata description |
-| `APP_URL` | Canonical URL (for metadata) |
-| `APP_HEADER_NAME` | Display name in site header |
-| `APP_FOOTER_NAME` | Display name in site footer |
+| Variable          | Purpose                      |
+| ----------------- | ---------------------------- |
+| `APP_NAME`        | Site metadata title          |
+| `APP_DESCRIPTION` | Site metadata description    |
+| `APP_URL`         | Canonical URL (for metadata) |
 
 ## Architecture
 

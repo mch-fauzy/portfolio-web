@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import { Container } from '@/shared/components/container';
 import { SectionBadge } from '@/shared/components/section-badge';
@@ -32,7 +33,13 @@ export function ContactSection() {
                   className="flex size-9 items-center justify-center rounded-md border border-border text-xs text-muted-foreground transition-all hover:border-primary hover:text-primary hover:shadow-[0_0_12px_hsl(var(--primary)/0.2)]"
                   aria-label={link.label}
                 >
-                  {link.label.slice(0, 2).toUpperCase()}
+                  <Image
+                    src={link.icon}
+                    alt={link.label}
+                    width={16}
+                    height={16}
+                    className="invert"
+                  />
                 </Link>
               ))}
             </div>

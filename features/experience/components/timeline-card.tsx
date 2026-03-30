@@ -47,11 +47,11 @@ export function TimelineCard({
             </p>
           </div>
           <div className="flex items-center gap-2">
-            {isFirst && (
+            {isFirst ? (
               <span className="rounded-sm bg-primary/10 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-primary">
                 Current
               </span>
-            )}
+            ) : null}
             <ChevronDown
               className={cn(
                 'size-4 text-muted-foreground transition-transform',
