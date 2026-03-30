@@ -38,9 +38,9 @@ export function BackToTop({ threshold = 320 }: BackToTopProps) {
       onClick={handleClick}
       className={cn(
         "fixed bottom-6 right-6 z-50 flex h-10 w-10 items-center justify-center rounded-full border",
-        "border-black text-black",
-        "bg-background/95 shadow-md shadow-black/10",
-        "transition-all duration-200 hover:bg-background",
+        "border-border text-foreground",
+        "bg-card shadow-md shadow-black/20",
+        "transition-all duration-200 hover:border-primary hover:text-primary",
         "focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
         visible ? "opacity-100" : "pointer-events-none translate-y-4 opacity-0",
       )}
