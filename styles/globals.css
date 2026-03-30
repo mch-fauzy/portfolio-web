@@ -4,9 +4,9 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: 0 0% 2%;
+  --background: 0 0% 4%;
   --foreground: 0 0% 94%;
-  --card: 0 0% 4%;
+  --card: 0 0% 7%;
   --card-foreground: 0 0% 94%;
   --popover: 0 0% 4%;
   --popover-foreground: 0 0% 94%;
