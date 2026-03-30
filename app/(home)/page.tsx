@@ -1,9 +1,9 @@
-import { HeroSection } from "@/components/shared/sections/hero/hero-section";
-import { AboutSection } from "@/components/shared/sections/about/about-section";
-import { ExperienceSection } from "@/components/shared/sections/experience/experience-section";
-import { ProjectsSection } from "@/components/shared/sections/projects/projects-section";
-import { SkillsSection } from "@/components/shared/sections/skills/skills-section";
-import { ContactSection } from "@/components/shared/sections/contact/contact-section";
+import { HeroSection } from "@/features/hero/components/hero-section";
+import { AboutSection } from "@/features/about/components/about-section";
+import { ExperienceSection } from "@/features/experience/components/experience-section";
+import { ProjectsSection } from "@/features/projects/components/projects-section";
+import { SkillsSection } from "@/features/skills/components/skills-section";
+import { ContactSection } from "@/features/contact/components/contact-section";
 import { SiteFooter } from "@/shared/components/site-footer";
 import { SiteHeader } from "@/shared/components/site-header";
 import { BackToTop } from "@/shared/components/back-to-top";

@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useState } from "react";
-import type { ProjectMedia } from "@/types/portfolio";
+import type { ProjectMedia } from "@/features/projects/types/projects.types";
 import type { CarouselApi } from "@/shared/components/ui/carousel";
 import {
   Carousel,
@@ -11,7 +11,7 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/shared/components/ui/carousel";
-import { cn } from "@/lib/utils";
+import { cn } from "@/shared/utils/cn";
 
 interface ProjectCarouselProps {
   readonly mediaItems: readonly ProjectMedia[];

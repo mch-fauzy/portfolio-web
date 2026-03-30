@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { Container } from "@/shared/components/container";
 import { Button } from "@/shared/components/ui/button";
-import { heroMetrics, heroProfileImage } from "@/lib/portfolio-data";
+import { heroMetrics, heroProfileImage } from "@/features/hero/constants/hero.constants";
 
 export function HeroSection() {
   return (

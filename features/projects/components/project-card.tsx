@@ -3,11 +3,11 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { useMemo } from "react";
-import type { ProjectItem } from "@/types/portfolio";
+import type { ProjectItem } from "@/features/projects/types/projects.types";
 import { Badge } from "@/shared/components/ui/badge";
 import { Button } from "@/shared/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/shared/components/ui/card";
-import { ProjectCarousel } from "@/components/shared/sections/projects/project-carousel";
+import { ProjectCarousel } from "@/features/projects/components/project-carousel";
 
 interface ProjectCardProps {
   readonly project: ProjectItem;

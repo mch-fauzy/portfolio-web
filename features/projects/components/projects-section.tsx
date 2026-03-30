@@ -1,7 +1,7 @@
 import { Container } from "@/shared/components/container";
 import { SectionBadge } from "@/shared/components/section-badge";
-import { featuredProjects } from "@/lib/portfolio-data";
-import { ProjectCard } from "@/components/shared/sections/projects/project-card";
+import { featuredProjects } from "@/features/projects/constants/projects.constants";
+import { ProjectCard } from "@/features/projects/components/project-card";
 
 export function ProjectsSection() {
   return (

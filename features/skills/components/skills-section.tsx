@@ -3,7 +3,7 @@ import { Container } from "@/shared/components/container";
 import { SectionBadge } from "@/shared/components/section-badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/shared/components/ui/card";
 import { Badge } from "@/shared/components/ui/badge";
-import { skills } from "@/lib/portfolio-data";
+import { skills } from "@/features/skills/constants/skills.constants";
 import { JSX } from "react";
 
 const iconByCategory: Record<string, JSX.Element> = {

@@ -1,6 +1,6 @@
 import { Container } from "@/shared/components/container";
 import { SectionBadge } from "@/shared/components/section-badge";
-import { availability } from "@/lib/portfolio-data";
+import { availability } from "@/features/about/constants/about.constants";
 
 export function AboutSection() {
   return (

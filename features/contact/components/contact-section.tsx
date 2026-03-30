@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Container } from "@/shared/components/container";
 import { SectionBadge } from "@/shared/components/section-badge";
 import { Button } from "@/shared/components/ui/button";
-import { contact } from "@/lib/portfolio-data";
+import { contact } from "@/features/contact/constants/contact.constants";
 
 export function ContactSection() {
   return (
