@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { Container } from "@/components/shared/container/container";
-import { SectionBadge } from "@/components/shared/sections/section-badge";
+import { Container } from "@/shared/components/container";
+import { SectionBadge } from "@/shared/components/section-badge";
 import { Button } from "@/shared/components/ui/button";
 import { contact } from "@/lib/portfolio-data";
 

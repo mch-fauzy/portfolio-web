@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { Container } from "@/components/shared/container/container";
+import { Container } from "@/shared/components/container";
 import { Button } from "@/shared/components/ui/button";
 import { heroMetrics, heroProfileImage } from "@/lib/portfolio-data";
 

@@ -1,6 +1,6 @@
 import { Monitor, Server, Sparkles, Workflow } from "lucide-react";
-import { Container } from "@/components/shared/container/container";
-import { SectionBadge } from "@/components/shared/sections/section-badge";
+import { Container } from "@/shared/components/container";
+import { SectionBadge } from "@/shared/components/section-badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/shared/components/ui/card";
 import { Badge } from "@/shared/components/ui/badge";
 import { skills } from "@/lib/portfolio-data";

@@ -1,5 +1,5 @@
-import { Container } from "@/components/shared/container/container";
-import { SectionBadge } from "@/components/shared/sections/section-badge";
+import { Container } from "@/shared/components/container";
+import { SectionBadge } from "@/shared/components/section-badge";
 import { availability } from "@/lib/portfolio-data";
 
 export function AboutSection() {

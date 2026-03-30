@@ -4,10 +4,10 @@ import { ExperienceSection } from "@/components/shared/sections/experience/exper
 import { ProjectsSection } from "@/components/shared/sections/projects/projects-section";
 import { SkillsSection } from "@/components/shared/sections/skills/skills-section";
 import { ContactSection } from "@/components/shared/sections/contact/contact-section";
-import { SiteFooter } from "@/components/shared/footer/site-footer";
-import { SiteHeader } from "@/components/shared/header/site-header";
-import { BackToTop } from "@/components/shared/navigation/back-to-top";
-import { appConfig } from "@/configs/config";
+import { SiteFooter } from "@/shared/components/site-footer";
+import { SiteHeader } from "@/shared/components/site-header";
+import { BackToTop } from "@/shared/components/back-to-top";
+import { appConfig } from "@/shared/lib/config";
 
 export default function Home() {
   return (
