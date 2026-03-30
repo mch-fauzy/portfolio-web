@@ -23,5 +23,5 @@ export const SOCIAL_LINKS: readonly SocialLink[] = [
     rel: 'noreferrer',
     icon: '/icons/linkedin.svg',
   },
-  { label: 'Email', href: 'mailto:mufa.work@gmail.com', icon: '/icons/gmail.svg' },
+  { label: 'Email', href: 'mailto:mucha.fauzy@gmail.com', icon: '/icons/gmail.svg' },
 ];
