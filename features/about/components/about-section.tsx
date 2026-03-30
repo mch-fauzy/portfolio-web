@@ -1,5 +1,6 @@
 import { Container } from "@/shared/components/container";
 import { SectionBadge } from "@/shared/components/section-badge";
+import { ScrollReveal } from "@/shared/components/scroll-reveal";
 import {
   availability,
   quickFacts,
@@ -12,7 +13,8 @@ export function AboutSection() {
       <Container>
         <SectionBadge eyebrow="About" title="Who I am" />
 
-        <div className="grid gap-12 lg:grid-cols-2">
+        <ScrollReveal>
+          <div className="grid gap-12 lg:grid-cols-2">
           {/* Narrative */}
           <div className="space-y-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
             <p>
@@ -78,6 +80,7 @@ export function AboutSection() {
             </div>
           </div>
         </div>
+        </ScrollReveal>
       </Container>
     </section>
   );
