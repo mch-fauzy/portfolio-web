@@ -2,18 +2,50 @@ import type { ExperienceItem } from '@/features/experience/types/experience';
 
 export const EXPERIENCE: readonly ExperienceItem[] = [
   {
-    company: 'DOT Indonesia',
-    role: 'Backend Engineer',
-    employmentType: 'Contract / Freelance',
-    period: 'Mar 2025 - Present',
+    company: 'Cofounderie',
+    role: 'Full Stack Engineer',
+    employmentType: 'Freelance',
+    period: 'Feb 2026 - Present',
     location: 'Remote',
     summary:
-      'Delivering secure access control and cargo workflows for the Java Integrated Industrial and Ports Estate (JIIPE) while co-building a React-powered project monitoring platform for entertainment initiatives.',
+      'Shipping full-stack features for a water operations platform used by a UK engineering contractor while co-building a recruitment ATS SaaS, both built on Next.js and Supabase with row-level security for multi-tenant access.',
+    achievements: [
+      'Built Next.js API routes backed by Supabase for transactional records, IoT telemetry, and geospatial catchment queries used by field engineering teams.',
+      'Implemented role-based access control enforced at database, API, and UI layers so every user role sees only what they should across the water operations platform.',
+      'Delivered candidate pipelines and multi-company workspace flows for a recruitment ATS using React Hook Form, Zod validation, and TanStack Query caching.',
+      'Added Excel exports and audit trail reporting that gave operators a paper trail without leaving the platform.',
+    ],
+    tech: [
+      'Next.js',
+      'React',
+      'TypeScript',
+      'Supabase',
+      'PostgreSQL',
+      'PostGIS',
+      'Shadcn UI',
+      'Tailwind',
+      'Chakra UI',
+      'TanStack Query',
+      'React Hook Form',
+      'Zod',
+    ],
+  },
+  {
+    company: 'DOT Indonesia',
+    role: 'Backend Engineer',
+    employmentType: 'Contract',
+    period: 'Mar 2025 - April 2026',
+    location: 'Remote',
+    summary:
+      'Architected enterprise platforms for the Indonesian mining sector (Mind ID) and the Java Integrated Industrial and Ports Estate (JIIPE) while co-building a React-powered project monitoring platform for entertainment initiatives.',
     achievements: [
       'Shaped REST APIs for user, role, and QR-based gate access that handle thousands of daily checkpoint scans without downtime.',
       'Implemented schema migrations, seed scripts, and observability hooks (Sentry, structured logs) to keep deployments predictable.',
       'Coordinated integrations with Customs CEISA and PTOSM, ensuring compliance for cross-system data validation.',
       'Delivered project monitoring workflows by connecting React dashboards to Golang services for real-time budget tracking.',
+      'Architected backend services and REST APIs across the Mind ID enterprise mining platform, supporting project management, portfolio dashboards, risk tracking, and workflow approvals across operating teams.',
+      'Built an asynchronous job processing system on BullMQ with specialized processors that handle email delivery, notifications, activity logging, and performance calculations without blocking user-facing requests.',
+      'Implemented JWT dual-token authentication with Auth0 SSO and resource-based RBAC, backed by a TypeORM schema that tracks project baselines against live performance for executive reporting.',
     ],
     tech: [
       'NestJS',
@@ -27,6 +59,8 @@ export const EXPERIENCE: readonly ExperienceItem[] = [
       'Redis',
       'BullMQ',
       'Docker',
+      'Auth0',
+      'MinIO',
     ],
   },
   {

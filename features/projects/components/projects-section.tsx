@@ -5,7 +5,7 @@ import { FEATURED_PROJECTS } from '@/features/projects/constants/projects';
 import { ProjectCard } from '@/features/projects/components/project-card';
 import { ProjectCompactCard } from '@/features/projects/components/project-compact-card';
 
-const FEATURED_COUNT = 3;
+const FEATURED_COUNT = 6;
 
 export function ProjectsSection() {
   const featured = FEATURED_PROJECTS.slice(0, FEATURED_COUNT);
