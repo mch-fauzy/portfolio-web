@@ -4,35 +4,41 @@ export const FEATURED_PROJECTS: readonly ProjectItem[] = [
   {
     name: 'Water Movement Operations Platform',
     description:
-      'Water operations platform for a UK civil and mechanical engineering contractor, tracking collection sites, discharge sites, wastewater catchment areas, and IoT device telemetry for fleet operations.',
+      'Multi-tenant water operations platform for a UK environmental services company. A driver mobile app records tanker collections and discharges, and an office dashboard tracks them against collection and discharge sites, catchment zones, and IoT SmartTip meter telemetry.',
     impact:
-      'Gave field engineers a unified view across desktop and mobile with role-based access enforced at every layer from database to UI.',
+      'Office staff resolve flagged movements (missing collections, out-of-site loads, volume discrepancies) in a single drawer, with every decision kept in an audit trail and access enforced by eight roles from API to row-level security. A performance pass cut repeat page loads from about 1.4 s to 30 ms.',
     stack: [
       'Next.js',
       'TypeScript',
+      'Hono',
       'Supabase',
       'PostgreSQL',
       'PostGIS',
-      'Shadcn UI',
+      'TanStack Query',
+      'Zod',
       'Tailwind CSS',
     ],
     galleries: [
       {
-        src: '/images/gle-water-movement-platform/collection-site-view-modal.webp',
-        alt: 'Detailed view modal for a water collection site showing operational metadata.',
+        src: '/images/gle-water-movement-platform/dashboard.webp',
+        alt: 'Operations dashboard summarising water movements, volumes and items needing attention.',
         priority: true,
       },
       {
-        src: '/images/gle-water-movement-platform/water-movement-page.webp',
-        alt: 'Water movement tracking page listing collection and discharge activity across sites.',
+        src: '/images/gle-water-movement-platform/water-movement-list.webp',
+        alt: 'Water movement list showing collection and discharge activity across sites.',
       },
       {
-        src: '/images/gle-water-movement-platform/mobile-discharge-page.webp',
-        alt: 'Mobile interface for logging discharge site activity during field operations.',
+        src: '/images/gle-water-movement-platform/movement-detail-drawer.webp',
+        alt: 'Movement detail drawer with a journey map from collection to discharge site.',
       },
       {
-        src: '/images/gle-water-movement-platform/water-audit-trail.webp',
-        alt: 'Audit trail report showing chronological record of water operations for compliance.',
+        src: '/images/gle-water-movement-platform/resolve-flags-drawer.webp',
+        alt: 'Resolve panel for flagged movements with link, accept and create-site actions.',
+      },
+      {
+        src: '/images/gle-water-movement-platform/sites-and-zones.webp',
+        alt: 'Sites and zones map of collection and discharge sites with catchment zones.',
       },
     ],
   },
